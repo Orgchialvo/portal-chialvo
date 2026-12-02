@@ -636,6 +636,16 @@ body { font-family: 'Inter', -apple-system, sans-serif; background: var(--gray-1
         </div>
       </div>
 
+      <div class="miembro-card">
+        <img src="img_equipo_yamil.png" class="miembro-avatar" alt="Yamil" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+        <div class="miembro-avatar-placeholder" style="display:none">Y</div>
+        <div class="miembro-nombre">Yamil</div>
+        <div class="miembro-area">Agro</div>
+        <div class="miembro-btns">
+          <a class="miembro-mail" href="mailto:yamil@orgchialvo.com.ar">✉ Mail</a>
+        </div>
+      </div>
+
     </div>
   </div>
 </div>
@@ -1257,29 +1267,29 @@ function backToList() {
 
 // ── PRÓXIMAS VISITAS ──
 var VISITAS = [
-  // Octubre — Semana 5 (semana en curso)
-  { fecha: '2026-10-27', dia: 'Mar', locs: ['Bandera','Añatuya','Fernandez','Pinto','Selva'], resp: 'Javier' },
-  { fecha: '2026-10-28', dia: 'Mié', locs: ['Arrufó','Villa Trinidad','San Guillermo'], resp: 'Gerardo' },
-  { fecha: '2026-10-28', dia: 'Mié', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Fernando' },
-  { fecha: '2026-10-28', dia: 'Mié', locs: ['Ceres'], resp: 'Marcelo' },
-  // Noviembre — Semana 1
-  { fecha: '2026-11-04', dia: 'Mié', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Marcelo' },
-  { fecha: '2026-11-05', dia: 'Jue', locs: ['Ceres','Selva'], resp: 'Fernando' },
-  { fecha: '2026-11-05', dia: 'Jue', locs: ['Arrufó','Villa Trinidad'], resp: 'Javier' },
-  // Noviembre — Semana 2
-  { fecha: '2026-11-10', dia: 'Mar', locs: ['Bandera','Añatuya','Fernandez','Pinto','Selva'], resp: 'Fernando' },
-  { fecha: '2026-11-10', dia: 'Mar', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Mauricio' },
-  { fecha: '2026-11-11', dia: 'Mié', locs: ['Ceres'], resp: 'Gerardo' },
-  { fecha: '2026-11-12', dia: 'Jue', locs: ['Arrufó','Villa Trinidad'], resp: 'Javier' },
-  // Noviembre — Semana 3
-  { fecha: '2026-11-18', dia: 'Mié', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Javier' },
-  { fecha: '2026-11-19', dia: 'Jue', locs: ['Arrufó','Villa Trinidad','San Guillermo'], resp: 'Fernando' },
-  { fecha: '2026-11-19', dia: 'Jue', locs: ['Ceres','Selva'], resp: 'Marcelo' },
-  // Noviembre — Semana 4
-  { fecha: '2026-11-25', dia: 'Mié', locs: ['Bandera','Añatuya','Fernandez','Pinto','Selva'], resp: 'Gerardo' },
-  { fecha: '2026-11-25', dia: 'Mié', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Fernando' },
-  { fecha: '2026-11-26', dia: 'Jue', locs: ['Arrufó','Villa Trinidad'], resp: 'Javier' },
-  { fecha: '2026-11-26', dia: 'Jue', locs: ['Ceres'], resp: 'Mauricio' }
+  // Diciembre — Semana 1
+  { fecha: '2026-12-03', dia: 'Jue', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Fernando' },
+  { fecha: '2026-12-03', dia: 'Jue', locs: ['Arrufó','Villa Trinidad'], resp: 'Gerardo' },
+  { fecha: '2026-12-04', dia: 'Vie', locs: ['Ceres','Selva'], resp: 'Mauricio' },
+  // Diciembre — Semana 2
+  { fecha: '2026-12-09', dia: 'Mié', locs: ['Bandera','Añatuya','Fernandez','Pinto','Selva'], resp: 'Marcelo' },
+  { fecha: '2026-12-10', dia: 'Jue', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Fernando' },
+  { fecha: '2026-12-10', dia: 'Jue', locs: ['Arrufó','Villa Trinidad'], resp: 'Javier' },
+  { fecha: '2026-12-11', dia: 'Vie', locs: ['Ceres'], resp: 'Mauricio' },
+  // Diciembre — Semana 3
+  { fecha: '2026-12-16', dia: 'Mié', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Javier' },
+  { fecha: '2026-12-16', dia: 'Mié', locs: ['Arrufó','Villa Trinidad'], resp: 'Fernando' },
+  { fecha: '2026-12-17', dia: 'Jue', locs: ['Ceres','Selva'], resp: 'Mauricio' },
+  // Diciembre — Semana 4
+  { fecha: '2026-12-22', dia: 'Mar', locs: ['Bandera','Añatuya','Fernandez','Pinto','Selva'], resp: 'Javier' },
+  { fecha: '2026-12-22', dia: 'Mar', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Gerardo' },
+  { fecha: '2026-12-23', dia: 'Mié', locs: ['Arrufó','Villa Trinidad','San Guillermo'], resp: 'Marcelo' },
+  { fecha: '2026-12-23', dia: 'Mié', locs: ['Ceres'], resp: 'Mauricio' },
+  // Diciembre — Semana 5 (cierre de mes)
+  { fecha: '2026-12-28', dia: 'Lun', locs: ['Bandera','Añatuya','Fernandez','Pinto','Selva'], resp: 'Fernando' },
+  { fecha: '2026-12-28', dia: 'Lun', locs: ['Tostado','Pozo Borrado','Villa Minetti'], resp: 'Mauricio' },
+  { fecha: '2026-12-28', dia: 'Lun', locs: ['Ceres'], resp: 'Marcelo' },
+  { fecha: '2026-12-29', dia: 'Mar', locs: ['Arrufó','Villa Trinidad','San Guillermo'], resp: 'Horacio' }
 ];
 
 function getSemanaBounds() {
